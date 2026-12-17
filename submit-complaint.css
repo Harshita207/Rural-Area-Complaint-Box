@@ -1,0 +1,134 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa, #e8f5e9);
+    color: #333;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+/* Main container */
+.container {
+    max-width: 650px;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #167d55;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Form labels */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+/* Input fields */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #fff;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #198754;
+    box-shadow: 0 0 5px rgba(25, 135, 84, 0.25);
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* Submit button */
+button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background: #198754;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    background: #126b40;
+    transform: translateY(-2px);
+}
+
+button[type="submit"]:disabled {
+    background: #8aab98;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Back button */
+.back-btn {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #198754;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .container {
+        padding: 22px 18px;
+        margin: 10px auto;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}

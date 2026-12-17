@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Track Complaint</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+    <a class="logo" href="index.html">🌿 Rural Complaint Box</a>
+    <nav>
+        <a href="user-dashboard.html">Dashboard</a>
+        <a href="submit-complaint.html">Submit Complaint</a>
+    </nav>
+</header>
+
+<main class="container">
+<section class="form-card">
+    <h1>Track Your Complaint</h1>
+    <p class="muted">Enter the complaint ID you received after submitting.</p>
+
+    <div id="message" class="message" hidden></div>
+
+    <form id="track-form">
+        <div class="field">
+            <label for="complaint-id">Complaint ID</label>
+            <input id="complaint-id" required placeholder="Example: RACB-123456">
+        </div>
+        <button class="btn" type="submit">Check Status</button>
+    </form>
+
+    <div id="track-result"></div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

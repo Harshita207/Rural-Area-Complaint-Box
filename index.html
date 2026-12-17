@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rural Area Complaint Box</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+    <a href="index.html" class="logo">🌿 Rural Complaint Box</a>
+    <nav>
+        <a href="index.html" data-en="Home" data-hi="होम" data-mr="मुख्यपृष्ठ">Home</a>
+        <a href="user-login.html" data-en="User Login" data-hi="यूज़र लॉगिन" data-mr="वापरकर्ता लॉगिन">User Login</a>
+        <a href="helpline.html" data-en="Helpline" data-hi="हेल्पलाइन" data-mr="मदत केंद्र">Helpline</a>
+        <a href="admin-login.html">Admin</a>
+        <select id="language" onchange="changeLanguage(this.value)">
+            <option value="en">English</option>
+            <option value="hi">हिंदी</option>
+            <option value="mr">मराठी</option>
+        </select>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="hero">
+        <span class="tag">YOUR VILLAGE, YOUR VOICE</span>
+        <h1 data-en="Your voice can improve your village."
+            data-hi="आपकी आवाज़ आपके गाँव को बेहतर बना सकती है।"
+            data-mr="तुमचा आवाज तुमचे गाव अधिक चांगले करू शकतो.">
+            Your voice can improve your village.
+        </h1>
+        <p data-en="Report local problems easily and track their progress online."
+           data-hi="स्थानीय समस्याओं की शिकायत करें और उनकी प्रगति ऑनलाइन देखें।"
+           data-mr="स्थानिक समस्यांची तक्रार नोंदवा आणि त्यांची प्रगती ऑनलाइन पाहा.">
+            Report local problems easily and track their progress online.
+        </p>
+        <div class="actions">
+            <a class="btn" href="user-login.html">Submit a Complaint</a>
+            <a class="btn btn-light" href="track-complaint.html">Track Complaint</a>
+        </div>
+    </section>
+
+    <h2 class="section-title">What can you report?</h2>
+    <section class="grid">
+        <article class="card">
+            <div class="emoji">💧</div>
+            <h3>Water Problems</h3>
+            <p>Water shortage, leakage and supply problems.</p>
+        </article>
+        <article class="card">
+            <div class="emoji">🛣️</div>
+            <h3>Road Problems</h3>
+            <p>Broken roads, potholes and damaged streets.</p>
+        </article>
+        <article class="card">
+            <div class="emoji">💡</div>
+            <h3>Electricity</h3>
+            <p>Power cuts and streetlight problems.</p>
+        </article>
+        <article class="card">
+            <div class="emoji">🧹</div>
+            <h3>Sanitation</h3>
+            <p>Waste collection and drainage problems.</p>
+        </article>
+        <article class="card">
+            <div class="emoji">📍</div>
+            <h3>Other Issues</h3>
+            <p>Report other local community problems.</p>
+        </article>
+        <article class="card">
+            <div class="emoji">📊</div>
+            <h3>Track Progress</h3>
+            <p>Check the current status of your complaint.</p>
+        </article>
+    </section>
+</main>
+
+<footer>Rural Area Complaint Box | A Better Village for Everyone</footer>
+<script src="script.js"></script>
+</body>
+</html>

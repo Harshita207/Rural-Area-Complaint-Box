@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+    <a class="logo" href="index.html">🌿 Rural Complaint Box</a>
+    <nav><a href="index.html">Home</a></nav>
+</header>
+
+<main class="container">
+<section class="form-card">
+    <h1>Administrator Login</h1>
+    <p class="muted">Authorized administrators only.</p>
+
+    <div id="message" class="message" hidden></div>
+
+    <form id="admin-login-form">
+        <div class="field">
+            <label for="admin-email">Admin email</label>
+            <input id="admin-email" type="email" required>
+        </div>
+        <div class="field">
+            <label for="admin-password">Password</label>
+            <input id="admin-password" type="password" required>
+        </div>
+        <button class="btn" type="submit">Admin Login</button>
+    </form>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

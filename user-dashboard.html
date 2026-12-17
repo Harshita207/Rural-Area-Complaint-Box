@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+    <a class="logo" href="index.html">🌿 Rural Complaint Box</a>
+    <nav>
+        <a href="submit-complaint.html">New Complaint</a>
+        <a href="track-complaint.html">Track</a>
+        <a href="helpline.html">Help</a>
+        <button class="btn" onclick="logout()">Log Out</button>
+    </nav>
+</header>
+
+<main class="container">
+    <h1>My Dashboard</h1>
+    <p class="muted">Welcome! Check the progress of your complaints below.</p>
+
+    <div class="actions">
+        <a href="submit-complaint.html" class="btn">+ New Complaint</a>
+        <a href="track-complaint.html" class="btn btn-light">Track by ID</a>
+    </div>
+
+    <div id="my-complaints" class="grid" style="margin-top:22px"></div>
+    <div id="message" class="message" hidden></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

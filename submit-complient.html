@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Complaint | Rural Area Complaint Box</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .complaint-container {
+      max-width: 650px;
+      margin: 40px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .complaint-container h1 {
+      text-align: center;
+      color: #216b45;
+      margin-bottom: 10px;
+    }
+
+    .complaint-container p {
+      text-align: center;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 7px;
+      font-weight: 600;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+      box-sizing: border-box;
+    }
+
+    .form-group textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 13px;
+      background: #218c55;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .submit-btn:hover {
+      background: #176b40;
+    }
+
+    #message {
+      margin-top: 15px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .back-link {
+      display: block;
+      margin-top: 20px;
+      text-align: center;
+      color: #216b45;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="complaint-container">
+    <h1>Submit a Complaint</h1>
+    <p>Help us improve your village by reporting local problems.</p>
+
+    <form id="complaint-form">
+
+      <div class="form-group">
+        <label for="category">Complaint Category *</label>
+        <select id="category" name="category" required>
+          <option value="">Select a category</option>
+          <option value="Water">Water Supply</option>
+          <option value="Roads">Roads and Transport</option>
+          <option value="Electricity">Electricity</option>
+          <option value="Sanitation">Sanitation and Garbage</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="village">Village Name *</label>
+        <input
+          type="text"
+          id="village"
+          name="village"
+          placeholder="Enter your village name"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="location">Exact Location *</label>
+        <input
+          type="text"
+          id="location"
+          name="location"
+          placeholder="Street, landmark, or area"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="description">Complaint Description *</label>
+        <textarea
+          id="description"
+          name="description"
+          placeholder="Explain the problem in detail..."
+          minlength="10"
+          maxlength="3000"
+          required
+        ></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">
+        Submit Complaint
+      </button>
+
+      <p id="message" role="status" aria-live="polite"></p>
+    </form>
+
+    <a href="user-dashboard.html" class="back-link">
+      Back to Dashboard
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

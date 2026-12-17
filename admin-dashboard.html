@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+    <a class="logo" href="index.html">🌿 Rural Complaint Box</a>
+    <nav><button class="btn" onclick="logout()">Log Out</button></nav>
+</header>
+
+<main class="container">
+    <h1>Admin Dashboard</h1>
+    <p class="muted">Review complaints and update their progress.</p>
+
+    <div id="message" class="message" hidden></div>
+
+    <section class="grid" style="margin-top:20px">
+        <div class="card">
+            <h3>💧 Water</h3>
+            <p id="count-Water">0 complaints</p>
+        </div>
+        <div class="card">
+            <h3>🛣️ Roads</h3>
+            <p id="count-Roads">0 complaints</p>
+        </div>
+        <div class="card">
+            <h3>💡 Electricity</h3>
+            <p id="count-Electricity">0 complaints</p>
+        </div>
+    </section>
+
+    <div class="grid" style="margin-top:20px">
+        <div class="field">
+            <label for="filter-category">Filter by category</label>
+            <select id="filter-category">
+                <option value="">All categories</option>
+                <option>Water</option>
+                <option>Roads</option>
+                <option>Electricity</option>
+                <option>Sanitation</option>
+                <option>Other</option>
+            </select>
+        </div>
+        <div class="field">
+            <label for="filter-status">Filter by status</label>
+            <select id="filter-status">
+                <option value="">All statuses</option>
+                <option>Submitted</option>
+                <option>In Progress</option>
+                <option>Resolved</option>
+                <option>Rejected</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Complaint ID</th>
+                    <th>Category / Location</th>
+                    <th>Description</th>
+                    <th>Status</th>
+                    <th>Progress update</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="admin-rows"></tbody>
+        </table>
+    </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

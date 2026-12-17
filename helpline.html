@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Helpline</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+    <a class="logo" href="index.html">🌿 Rural Complaint Box</a>
+    <nav><a href="index.html">Home</a><a href="user-login.html">User Login</a></nav>
+</header>
+
+<main class="container">
+    <section class="hero">
+        <h1>Help & Helpline</h1>
+        <p>If you face a website problem, use the support information below.</p>
+    </section>
+
+    <section class="grid" style="margin-top:20px">
+        <article class="card">
+            <div class="emoji">🖥️</div>
+            <h3>Server Problem</h3>
+            <p>Refresh the page and check your internet connection.</p>
+            <button class="btn" id="health-check" style="margin-top:15px">
+                Check Server
+            </button>
+        </article>
+
+        <article class="card">
+            <div class="emoji">🏢</div>
+            <h3>Gram Panchayat</h3>
+            <p>Contact your local Gram Panchayat for assistance with village issues.</p>
+        </article>
+
+        <article class="card">
+            <div class="emoji">📩</div>
+            <h3>Project Support</h3>
+            <p>Contact your website administrator if the portal is unavailable.</p>
+        </article>
+    </section>
+
+    <div id="message" class="message" hidden></div>
+
+    <div class="notice">
+        Add verified local contact numbers before using this website publicly.
+        This front-end demo cannot contact a real support team by itself.
+    </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
